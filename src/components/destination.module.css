@@ -263,6 +263,11 @@
     width: 70%;
   }
 
+.planetName {
+  width: 60%;
+  font-size: 50px;
+}
+
   .description {
     width: 90%;
     text-align: center;
@@ -273,7 +278,7 @@
     text-align: center;
   }
   .line {
-    width: 80%;
+    width: 60%;
   }
 
   .top {
