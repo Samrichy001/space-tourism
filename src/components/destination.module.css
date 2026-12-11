@@ -269,6 +269,7 @@
 }
 
   .description {
+    margin: 20px auto;
     width: 80%;
     text-align: center;
     font-size: 14px;
@@ -280,6 +281,7 @@
   }
   .line {
     width: 80%;
+    margin: 20px auto;
   }
 
   .top {
