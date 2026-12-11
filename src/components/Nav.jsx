@@ -23,29 +23,30 @@ export default function Nav({ setPage, page }) {
         </button>
         <div className={`${styles.navMenu} ${isOpen ? styles.active : ""}`}>
           <ul>
-            <li
-              className={`${styles.listed} ${page === "home" ? styles.activeNav : ""}`}
-              onClick={() => setPage("home")}
-            >
+            <li>
+              <button type="button" className={`${styles.listed} ${page === "home" ? styles.activeNav : ""}`}
+              onClick={() => setPage("home")}>
+            
               <strong className={styles.numbers}>00</strong> Home
+              </button>
             </li>
-            <li
-              className={`${styles.listed} ${page === "destination" ? styles.activeNav : ""}`}
-              onClick={() => setPage("destination")}
-            >
+            <li> 
+               <button type="button" className={`${styles.listed} ${page === "destination" ? styles.activeNav : ""}`}
+              onClick={() => setPage("destination")}>
               <strong className={styles.numbers}>01</strong> Destination
+               </button>
             </li>
-            <li
-              className={`${styles.listed} ${page === "crew" ? styles.activeNav : ""}`}
-              onClick={() => setPage("crew")}
-            >
+            <li> 
+              <button type="button" className={`${styles.listed} ${page === "crew" ? styles.activeNav : ""}`}
+              onClick={() => setPage("crew")}>
               <strong className={styles.numbers}>02</strong> Crew
+               </button>
             </li>
-            <li
-              className={`${styles.listed} ${page === "technology" ? styles.activeNav : ""}`}
-              onClick={() => setPage("technology")}
-            >
+            <li>
+              <button type="button" className={`${styles.listed} ${page === "technology" ? styles.activeNav : ""}`}
+              onClick={() => setPage("technology")}>
               <strong className={styles.numbers}>03</strong> Technology
+               </button>
             </li>
           </ul>
         </div>
