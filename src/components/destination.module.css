@@ -247,6 +247,11 @@
     margin: 0;
   }
 
+  .miniNav li {
+  margin: 30px auto;
+  letter-spacing: 1px;
+}
+
   .images {
     height: 80%;
     width: 70%;
@@ -254,8 +259,8 @@
   }
 
   .images img {
-    height: 350px;
-    width: 350px;
+    height: 70%;
+    width: 70%;
   }
 
   .description {
