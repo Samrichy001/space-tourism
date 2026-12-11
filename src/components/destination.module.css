@@ -265,11 +265,11 @@
 
 .planetName {
   width: 60%;
-  font-size: 50px;
+  font-size: 60px;
 }
 
   .description {
-    width: 60%;
+    width: 80%;
     text-align: center;
     font-size: 14px;
   }
@@ -279,7 +279,7 @@
     text-align: center;
   }
   .line {
-    width: 60%;
+    width: 80%;
   }
 
   .top {
