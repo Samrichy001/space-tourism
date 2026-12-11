@@ -1,0 +1,204 @@
+@import url("https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;700&family=Bellefair&family=Barlow:wght@400;700&display=swap");
+
+.container {
+  background-image: url("/assets/crew/background-crew-desktop.jpg");
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  font-family: "Barlow", sans-serif;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  padding: 0 0 0 0px;
+}
+
+.title {
+  margin-top: 50px;
+  margin-left: 10%;
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 28px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+.title strong {
+  color: rgba(255, 255, 255, 0.3);
+  margin-right: 15px;
+}
+
+.mainContent {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-grow: 1;
+  padding: 0 10%;
+  margin-bottom: 100px;
+  gap: 50px;
+}
+
+.textSection {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+}
+
+.role {
+  font-family: "Bellefair", serif;
+  font-size: 32px;
+  color: rgba(255, 255, 255, 0.5);
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  font-weight: normal;
+}
+
+.name {
+  font-family: "Bellefair", serif;
+  font-size: 56px;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+  font-weight: normal;
+}
+
+.bio {
+  font-family: "Barlow", sans-serif;
+  line-height: 1.8;
+  font-size: 18px;
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 80px;
+  max-width: 450px;
+}
+
+.dotsContainer {
+  display: flex;
+  gap: 20px;
+}
+
+.dot {
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  border: none;
+  background-color: rgba(255, 255, 255, 0.2);
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  padding: 0;
+}
+
+.dot:hover {
+  background-color: rgba(255, 255, 255, 0.5);
+}
+
+.activeDot {
+  background-color: white;
+}
+
+.imageSection {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  height: 100%;
+}
+
+.crewImage {
+  max-width: 100%;
+  max-height: 70vh;
+  object-fit: contain;
+}
+
+@media (max-width: 1024px) {
+  .container {
+    background-image: url("/assets/crew/background-crew-tablet.jpg");
+  }
+
+  .title {
+    margin-top: 40px;
+    font-size: 28px;
+    text-align: center;
+    margin-left: 0;
+    margin-bottom: 50px;
+    padding: 100px 0 0 0;
+  }
+
+  .mainContent {
+    flex-direction: column-reverse;
+    justify-content: flex-end;
+    padding: 0 10%;
+    gap: 30px;
+  }
+
+  .textSection {
+    width: 100%;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 100px;
+  }
+
+  .bio {
+    max-width: 80%;
+    margin-bottom: 40px;
+  }
+
+  .imageSection {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .crewImage {
+    max-height: 50vh;
+    min-width: 80vw;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    background-image: url("/assets/crew/background-crew-mobile.jpg");
+  }
+
+  .title {
+    margin-top: 0px;
+    padding: 60px 0 0 0;
+    font-size: 25px;
+    letter-spacing: 2px;
+  }
+
+  .mainContent {
+    flex-direction: column-reverse;
+    padding: 0 5%;
+    gap: 20px;
+    justify-content: center;
+  }
+
+  .role {
+    font-size: 18px;
+  }
+
+  .name {
+    font-size: 28px;
+    margin-bottom: 15px;
+  }
+
+  .bio {
+    max-width: 100%;
+    font-size: 15px;
+    margin-bottom: 30px;
+  }
+
+  .dotsContainer {
+    margin-bottom: 20px;
+  }
+
+  .dot {
+    width: 10px;
+    height: 10px;
+  }
+
+  .imageSection {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2); /* The line under the image in the design */
+    padding-bottom: 30px;
+  }
+
+  .crewImage {
+    max-height: 35vh;
+  }
+}

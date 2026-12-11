@@ -1,0 +1,166 @@
+.navbar {
+  max-width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0px;
+  padding: 50px 0px 0px 50px;
+}
+
+.navMenu {
+  position: relative;
+  display: flex;
+  width: 50%;
+  background-color: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+  padding-left: 5%;
+  padding-right: 10%;
+  margin-right: 0;
+  z-index: 1;
+}
+
+.navMenu ul {
+  display: flex;
+  justify-content: space-evenly;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+img {
+  flex-shrink: 0;
+}
+
+.line {
+  position: relative;
+  flex-grow: 1;
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.4);
+  margin-right: -2rem;
+  margin-left: 3rem;
+  z-index: 2;
+}
+
+.image {
+  display: none;
+  background: none;
+  border: none;
+}
+.listed {
+  list-style: none;
+  padding: 30px;
+
+  border-bottom: 3px solid transparent;
+  transition: border-color 0.2s ease;
+}
+
+.listed:hover {
+  border-bottom-color: rgba(255, 255, 255, 0.5);
+}
+
+.activeNav {
+  border-bottom-color: white !important;
+}
+
+.numbers {
+  padding-right: 0px;
+}
+
+@media (max-width: 1024px) {
+  .navbar {
+    padding: 0px 0px 0px 40px;
+    max-width: 100%;
+  }
+
+  .navMenu {
+    padding-right: 40px;
+  }
+
+  .listed {
+    padding: 40px 0px 40px 0px;
+    margin: 0px 10px 0px 10px;
+  }
+
+  .listed:hover {
+    border-bottom-color: rgba(255, 255, 255, 0.5);
+  }
+
+  strong {
+    display: none;
+  }
+
+  .line {
+    display: none;
+    flex-grow: 0;
+    margin-right: 0;
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 20px;
+    position: relative;
+    z-index: 3;
+  }
+
+  .image {
+    display: block;
+    padding: 5px;
+    position: relative;
+    z-index: 4;
+  }
+
+  .image img {
+    width: 30px;
+    height: 30px;
+  }
+
+  .navMenu {
+    display: none;
+  }
+
+  .navMenu ul {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .listed {
+    padding: 20px 40px;
+    margin: 0;
+  }
+
+  .listed:hover {
+    text-decoration: underline;
+    text-underline-offset: 5px;
+    text-decoration-thickness: 3px;
+    border-bottom-color: transparent;
+  }
+
+  .activeNav {
+    border-bottom-color: transparent !important;
+  }
+
+  .navMenu.active {
+    display: flex;
+    flex-direction: column;
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 0;
+    position: fixed;
+    width: 70%;
+    height: 100vh;
+    top: 0;
+    right: 0;
+    backdrop-filter: blur(15px);
+    padding-top: 100px;
+    z-index: 2;
+  }
+
+  .overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+  }
+}

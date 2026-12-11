@@ -1,0 +1,77 @@
+body {
+  border: 2px solid white;
+  background-image: url("../assets/home/background-home-desktop.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  min-height: 100vh;
+  max-height: 100%;
+  color: white;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  height: 100vh;
+  position: relative;
+  border: 2px solid white;
+  padding: 0%;
+}
+
+.navbar {
+  max-width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0px;
+  padding: 50px 20px 0px 20px;
+}
+
+.navMenu {
+  position: relative;
+  display: flex;
+  width: 40%;
+  background-color: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+  justify-content: space-between;
+  gap: 20px;
+  padding-left: 10%;
+
+  margin-right: 0;
+  z-index: 1;
+}
+
+img {
+  flex-shrink: 0;
+}
+
+.line {
+  position: relative;
+  flex-grow: 1;
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.4);
+  margin-right: -2rem;
+  margin-left: 3rem;
+  z-index: 2;
+}
+
+li {
+  list-style: none;
+  padding: 30px;
+}
+
+li:hover {
+  text-decoration: underline;
+  text-underline-offset: 32px;
+  text-decoration-thickness: 3px;
+}
+
+.section {
+  border: 2px solid white;
+  width: 35%;
+  height: 50%;
+  position: absolute;
+  bottom: 5%;
+  left: 7%;
+}

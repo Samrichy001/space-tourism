@@ -1,0 +1,222 @@
+@import url("https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;700&family=Bellefair&family=Barlow:wght@400;700&display=swap");
+
+.container {
+  background-image: url("/assets/technology/background-technology-desktop.jpg");
+  font-family: "Barlow", sans-serif;
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  color: white;
+  display: flex;
+  flex-direction: column;
+}
+
+.title {
+  margin-top: 50px;
+  margin-left: 10%;
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 28px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+.title strong {
+  color: rgba(255, 255, 255, 0.3);
+  margin-right: 15px;
+}
+
+.mainContent {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-grow: 1;
+  padding: 0 10%;
+  gap: 50px;
+  margin-bottom: 100px;
+}
+
+.textSection {
+  display: flex;
+  gap: 40px;
+  width: 50%;
+}
+
+/* The vertical numbers */
+.numbers {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.numButton {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: transparent;
+  color: white;
+  font-size: 32px;
+  font-family: "Bellefair", serif;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.numButton:hover {
+  border-color: white;
+}
+
+.activeNum {
+  background-color: white;
+  color: #0b0d17; /* Dark text for active button */
+}
+
+/* Text Info */
+.textInfo {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.terminology {
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 16px;
+  letter-spacing: 2.5px;
+  color: rgba(255, 255, 255, 0.7);
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  font-weight: normal;
+}
+
+.name {
+  font-family: "Bellefair", serif;
+  font-size: 56px;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+  font-weight: normal;
+}
+
+.description {
+  font-family: "Barlow", sans-serif;
+  line-height: 1.8;
+  font-size: 18px;
+  color: rgba(255, 255, 255, 0.7);
+  max-width: 450px;
+}
+
+.imageSection {
+  width: 50%;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.techImage {
+  max-width: 100%;
+  max-height: 70vh;
+  object-fit: contain;
+}
+
+@media (max-width: 1024px) {
+  .container {
+    background-image: url("/assets/technology/background-technology-tablet.jpg");
+  }
+
+  .title {
+    margin-top: 140px;
+    margin-bottom: 40px;
+    margin-left: 0;
+    text-align: center;
+    font-size: 28px;
+  }
+
+  .mainContent {
+    flex-direction: column-reverse;
+    justify-content: flex-end;
+    padding: 0;
+    gap: 40px;
+  }
+
+  .imageSection {
+    width: 100%;
+    justify-content: center;
+    padding: 0;
+    margin: 0;
+  }
+
+  .techImage {
+    max-height: 50vh;
+    width: 100vw;
+    object-fit: cover;
+  }
+
+  .textSection {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .name {
+    font-size: 40px;
+  }
+
+  .numbers {
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .numButton {
+    width: 60px;
+    height: 60px;
+    font-size: 24px;
+  }
+
+  .description {
+    max-width: 80%;
+    text-align: center;
+    margin: 0 auto;
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    background-image: url("/assets/technology/background-technology-mobile.jpg");
+  }
+
+  .title {
+    margin-top: 60px;
+    font-size: 25px;
+    letter-spacing: 2px;
+  }
+
+  .terminology {
+    font-size: 14px;
+  }
+
+  .name {
+    font-size: 28px;
+    margin-bottom: 15px;
+  }
+
+  .description {
+    font-size: 15px;
+    max-width: 90%;
+    line-height: 1.6;
+  }
+
+  .numbers {
+    gap: 15px;
+  }
+
+  .numButton {
+    width: 40px;
+    height: 40px;
+    font-size: 18px;
+  }
+
+  .techImage img {
+    width: 100%;
+  }
+}

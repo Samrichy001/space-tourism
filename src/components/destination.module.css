@@ -1,0 +1,280 @@
+@import url("https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;700&family=Bellefair&family=Barlow:wght@400;700&display=swap");
+
+.container {
+  background-image: url("/assets/destination/background-destination-desktop.jpg");
+  background-size: cover;
+  background-position: center;
+  font-family: "Barlow", sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  color: rgba(255, 255, 255);
+}
+
+.miniContainer {
+  margin-top: 50px;
+  display: flex;
+}
+
+.firstSection {
+  padding: 0px 50px 20px 30px;
+  min-width: 40%;
+  display: flex;
+  flex-direction: column;
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 28px;
+}
+
+.firstSection p {
+  margin-left: 20%;
+  word-spacing: 10px;
+  letter-spacing: 4px;
+  font-size: 28px;
+}
+
+.firstSection p strong {
+  color: rgba(255, 255, 255, 0.4);
+  padding-right: 20px;
+}
+
+.images {
+  height: 80%;
+  width: 70%;
+  margin: 50px;
+  margin-left: 25%;
+  padding: 30px;
+}
+
+.secondSection {
+  align-items: center;
+  padding-top: 80px;
+}
+
+.miniNav {
+  display: flex;
+  margin-right: 0;
+  padding-left: 15%;
+}
+
+.miniNav li {
+  list-style: none;
+  margin: 30px 20px 20px 15px;
+  padding-bottom: 10px;
+  letter-spacing: 2px;
+  color: rgba(255, 255, 255, 0.7);
+  font-family: "Barlow Condensed", sans-serif;
+  border-bottom: 3px solid transparent;
+  transition: border-color 0.2s ease;
+}
+
+.miniNav li:hover {
+  border-bottom-color: rgba(255, 255, 255, 0.5);
+}
+
+.miniNav li.activeMini {
+  border-bottom: 3px solid white;
+  color: rgba(255, 255, 255);
+}
+
+.planetName {
+  width: 70%;
+  margin: 20px auto;
+  font-size: 80px;
+  font-family: "Bellefair", serif;
+  text-transform: uppercase;
+}
+
+.planetName p {
+  padding: 10px 0px 0px 10px;
+  letter-spacing: 5px;
+}
+
+.description {
+  width: 50%;
+  margin: 20px 16%;
+  font-size: 16px;
+  margin-bottom: 30px;
+  letter-spacing: 1px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.description p {
+  padding: 10px;
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 18px;
+  letter-spacing: 1px;
+}
+
+.line {
+  width: 50%;
+  background-color: rgba(255, 255, 255, 0.4);
+  height: 1px;
+  margin: 10px 16%;
+}
+
+.distanceContainer {
+  width: 50%;
+  margin: 10px 16%;
+  display: flex;
+  justify-content: space-between;
+  padding: 30px 10px 0px 10px;
+  gap: 30px;
+}
+
+.distance {
+  margin: 10px;
+}
+
+.travelTime {
+  margin: 10px;
+}
+
+.top {
+  font-family: "Barlow Condensed", sans-serif;
+  word-spacing: 2px;
+  text-transform: uppercase;
+  padding-bottom: 20px;
+  letter-spacing: 1px;
+  font-size: 15px;
+}
+
+.bottom {
+  font-family: "Bellefair", serif;
+  text-transform: uppercase;
+  font-size: 30px;
+  word-spacing: 2px;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 1024px) {
+  .miniContainer {
+    flex-direction: column;
+  }
+
+  .container {
+    background-image: url("/assets/destination/background-destination-tablet.jpg");
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+  }
+
+  .firstSection {
+    padding: 0px;
+    font-size: 22px;
+    min-height: fit-content;
+  }
+
+  .firstSection p {
+    word-spacing: 10px;
+    letter-spacing: 3px;
+    margin: 100px 0 0 0;
+    padding: 10px;
+    text-align: center;
+  }
+
+  .images {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    height: 400px;
+    width: 500px;
+    margin: 20px auto;
+    padding: 30px;
+  }
+
+  .images img {
+    height: 400px;
+    width: 400px;
+  }
+
+  .secondSection {
+    align-items: center;
+    padding-top: 30px;
+  }
+
+  .miniNav {
+    display: flex;
+    margin-right: 0;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+  }
+
+  .miniNav li {
+    margin: 20px;
+    padding: 10px;
+  }
+
+  .planetName {
+    text-align: center;
+  }
+
+  .description {
+    width: 60%;
+    text-align: center;
+  }
+
+  .line {
+    width: 60%;
+  }
+
+  .distanceContainer {
+    width: 60%;
+    margin: 10px auto;
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 10px 30px 10px;
+    gap: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    background-image: url("/assets/destination/background-destination-mobile.jpg");
+  }
+
+  .miniContainer {
+    flex-direction: column;
+  }
+
+  .firstSection {
+    padding-top: 0;
+  }
+
+  .firstSection p {
+    font-size: 25px;
+    padding: 20px;
+    margin: 0;
+  }
+
+  .images {
+    height: 80%;
+    width: 70%;
+    margin: 10px auto;
+  }
+
+  .images img {
+    height: 350px;
+    width: 350px;
+  }
+
+  .description {
+    width: 90%;
+    text-align: center;
+  }
+
+  .distanceContainer {
+    flex-direction: column;
+    text-align: center;
+  }
+  .line {
+    width: 80%;
+  }
+
+  .top {
+    font-size: 15px;
+  }
+  .bottom {
+    font-size: 35px;
+  }
+}
