@@ -39,12 +39,13 @@ export default function Destination({ destinations, setPage, page }) {
             <div>
               <ul className={styles.miniNav}>
                 {destinations.map((planet, index) => (
-                  <li
+                  <li>
+                    <button type="button" 
                     key={planet.name}
                     onClick={() => setActiveIndex(index)}
-                    className={index === activeIndex ? styles.activeMini : ""}
-                  >
+                    className={index === activeIndex ? styles.activeMini : ""}>
                     {planet.name}
+                    </button>
                   </li>
                 ))}
               </ul>
