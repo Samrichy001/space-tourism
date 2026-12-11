@@ -59,6 +59,18 @@ img {
   border-bottom-color: rgba(255, 255, 255, 0.5);
 }
 
+button{
+  background: none;
+  border: none;
+    color: inherit;    
+  font: inherit;          
+  padding: 0;             
+  cursor: pointer;       
+  outline: none;          
+  width: 100%;            
+  text-align: left;
+}
+
 .activeNav {
   border-bottom-color: white !important;
 }
