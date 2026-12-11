@@ -9,11 +9,14 @@ export default function Home({ setPage, page }) {
         <div>
           <section className={styles.section}>
             <div className={styles.topText}>
-              <p>SO, YOU WANT TO TRAVEL TO</p>
+              <h1>
+                so you want to travel <br />
+                <br />
+                <span className={styles.space}>space</span>
+                <br />
+              </h1>
             </div>
-            <div className={styles.space}>
-              <p>SPACE</p>
-            </div>
+            <div></div>
             <div className={styles.bottomText}>
               <p>
                 Let’s face it; if you want to go to space, you might as well
@@ -23,10 +26,14 @@ export default function Home({ setPage, page }) {
               </p>
             </div>
           </section>
-          <div className={styles.explore}>
-            <div className={styles.explored}>
-              <p>EXPLORE</p>
-            </div>
+          <div>
+            <button
+              type="button"
+              className={styles.explore}
+              onClick={() => setPage("destination")}
+            >
+              EXPLORE
+            </button>
           </div>
         </div>
       </div>

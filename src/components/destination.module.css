@@ -51,15 +51,23 @@
 }
 
 .miniNav {
+  list-style: none;
   display: flex;
   margin-right: 0;
   padding-left: 15%;
 }
 
 .miniNav li {
+  margin: 10px;
+}
+
+.miniNav button {
   list-style: none;
-  margin: 30px 20px 20px 15px;
+  padding: 20px 10px 20px 10px;
   padding-bottom: 10px;
+  border-left: 0;
+  border-right: 0;
+  border-top: 0;
   letter-spacing: 2px;
   color: rgba(255, 255, 255, 0.7);
   font-family: "Barlow Condensed", sans-serif;
@@ -67,19 +75,31 @@
   transition: border-color 0.2s ease;
 }
 
-.miniNav li:hover {
+.miniNav button:hover {
   border-bottom-color: rgba(255, 255, 255, 0.5);
 }
 
-.miniNav li.activeMini {
+.miniNav button.activeMini {
   border-bottom: 3px solid white;
   color: rgba(255, 255, 255);
+}
+
+button {
+  background: none;
+  color: inherit;
+  font: inherit;
+  padding: 0;
+  cursor: pointer;
+  outline: none;
+  width: 100%;
+  text-align: left;
+  list-style: none;
 }
 
 .planetName {
   width: 70%;
   margin: 20px auto;
-  font-size: 80px;
+  font-size: 70px;
   font-family: "Bellefair", serif;
   text-transform: uppercase;
 }
@@ -248,9 +268,9 @@
   }
 
   .miniNav li {
-  margin: 30px auto;
-  letter-spacing: 1px;
-}
+    margin: 30px 5px 10px 5px;
+    letter-spacing: 1px;
+  }
 
   .images {
     height: 80%;
@@ -263,10 +283,10 @@
     width: 70%;
   }
 
-.planetName {
-  width: 60%;
-  font-size: 60px;
-}
+  .planetName {
+    width: 60%;
+    font-size: 50px;
+  }
 
   .description {
     margin: 20px auto;

@@ -17,27 +17,28 @@
   flex-direction: column;
   position: absolute;
   width: 30%;
-  top: 50%;
+  top: 40%;
   left: 8%;
 }
 
 .topText {
-  font-size: 28px;
-  font-weight: 50;
+  font-size: 12px;
   font-family: "Barlow Condensed", sans-serif;
+  text-transform: uppercase;
   word-spacing: 2px;
-  letter-spacing: 4px;
+  letter-spacing: 2px;
   margin: 0px 0px 0px 20px;
   color: rgba(255, 255, 255, 0.7);
 }
 
 .space {
-  padding: 0;
+  padding: 50px auto;
   font-family: "Bellefair", serif;
-  margin: 10px 20px 40px 20px;
+  margin: 50px 20px 40px 0px;
   font-size: 130px;
   letter-spacing: 2px;
-  font-weight: 500;
+  font-weight: 300;
+  color: white;
 }
 
 .bottomText {
@@ -61,7 +62,7 @@ P {
   justify-content: center;
   height: 30%;
   width: 15%;
-  top: 65%;
+  top: 55%;
   right: 15%;
   background-color: white;
   color: black;
@@ -70,6 +71,13 @@ P {
   letter-spacing: 5px;
   font-family: "Barlow", sans-serif;
   font-weight: 300;
+  outline: none;
+
+  transition: transform 0.3s ease;
+}
+
+.explore:hover {
+  transform: scale(1.05) !important;
 }
 
 @media (max-width: 1024px) {
@@ -140,7 +148,7 @@ P {
     padding: 10px 0 10px 0;
   }
 
-  .explored {
+  .explore {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -169,7 +177,7 @@ P {
     letter-spacing: 2px;
     word-spacing: 2px;
     padding: 20px;
-    font-size: 19px;
+    font-size: 12px;
     font-weight: 0;
   }
 
@@ -192,10 +200,8 @@ P {
 
   .explore {
     font-size: 30px;
-  }
-
-  .explored {
     height: 200px;
     width: 200px;
+    margin: 20px auto;
   }
 }

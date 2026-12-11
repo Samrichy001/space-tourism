@@ -41,7 +41,6 @@
   width: 50%;
 }
 
-/* The vertical numbers */
 .numbers {
   display: flex;
   flex-direction: column;
@@ -58,6 +57,7 @@
   font-size: 32px;
   font-family: "Bellefair", serif;
   cursor: pointer;
+  text-align: center;
   transition: all 0.3s ease;
 }
 

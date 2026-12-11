@@ -21,6 +21,7 @@
 }
 
 .navMenu ul {
+  list-style: none;
   display: flex;
   justify-content: space-evenly;
   width: 100%;
@@ -49,26 +50,21 @@ img {
 }
 .listed {
   list-style: none;
-  padding: 30px;
-
+  padding: 30px 10px 30px 10px;
+  border-left: 0;
+  border-right: 0;
+  border-top: 0;
   border-bottom: 3px solid transparent;
   transition: border-color 0.2s ease;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  outline: none;
+  width: 100%;
 }
 
 .listed:hover {
   border-bottom-color: rgba(255, 255, 255, 0.5);
-}
-
-button{
-  background: none;
-  border: none;
-    color: inherit;    
-  font: inherit;          
-  padding: 0;             
-  cursor: pointer;       
-  outline: none;          
-  width: 100%;            
-  text-align: left;
 }
 
 .activeNav {
@@ -122,6 +118,8 @@ button{
     padding: 5px;
     position: relative;
     z-index: 4;
+    margin-left: auto;
+    width: auto;
   }
 
   .image img {
