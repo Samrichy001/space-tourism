@@ -9,12 +9,10 @@ export default function Home({ setPage, page }) {
         <div>
           <section className={styles.section}>
             <div className={styles.topText}>
-              <h1>
-                so you want to travel <br />
-                <br />
-                <span className={styles.space}>space</span>
-                <br />
-              </h1>
+              so you want to travel <br />
+              <br />
+              <span className={styles.space}>space</span>
+              <br />
             </div>
             <div></div>
             <div className={styles.bottomText}>
